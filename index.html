@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="nebula"></div>
+<div class="scene-overlay" id="sceneOverlay"></div>
+<audio id="aud" loop><source src="Humbe.mp3" type="audio/mpeg"></audio>
+
+<div id="app">
+
+  <div id="title-screen">
+    <div class="ts-tag">✦ una historia para ti ✦</div>
+    <span class="ts-book">📖</span>
+    <div class="ts-title">Nuestra historia</div>
+    <div class="ts-names">Luis & Niurka</div>
+    <p class="ts-sub">Una noche mágica bajo las estrellas.<br>Tú decides cómo avanza...<br>y <em>él sabrá qué elegiste ☺️</em>. 🌙</p>
+    <button class="btn-start" onclick="startStory()">Comenzar ✨</button>
+  </div>
+
+  <div id="story-screen">
+    <div class="scene-header">
+      <div class="scene-icon" id="sceneIcon">🌙</div>
+      <div>
+        <div class="scene-chapter" id="chapterLabel">Capítulo 1</div>
+        <div class="scene-title-sm" id="chapterTitle"></div>
+      </div>
+    </div>
+    <div class="progress" id="progressDots"></div>
+    <div class="scene-art" id="sceneArt"></div>
+    <div class="story-card">
+      <p class="story-text" id="storyText"></p>
+    </div>
+    <div class="choices" id="choicesContainer"></div>
+  </div>
+
+  <div id="ending-screen">
+    <span class="ending-stars">🌙</span>
+    <div class="ending-title">El final de esta noche</div>
+
+    <div class="carta-wrap">
+      <div class="carta-header">
+        <span class="carta-header-icon">📜</span>
+        <span class="carta-header-title">Luis te lee esta carta...</span>
+      </div>
+      <div class="carta-body">
+        <span class="carta-saludo">Mi linda Niurka,</span>
+        <p class="carta-text">
+          Llevo mucho tiempo guardando esto.<br>
+          Desde que te conozco supe que había algo especial en ti.<br>
+          En tus ojos, en tu sonrisa, en tu carita preciosa,<br>
+          en cómo ríes, en cómo bailas aunque aun no lo veo jeje...<br>
+          en cómo eres sin pretender nada.<br><br>
+          Esta noche solo quería que sintieras<br>
+          lo que yo siento cada vez que estás cerca:<br>
+          que <em>el mundo tiene más color contigo en él.</em><br><br>
+          Gracias a Dios porque existes linda.<br>
+          Gracias a ti por estar aquí esta noche.<br>
+          <span class="gold">Quiero conocerte más, linda.<br>
+          Quiero estar ahí para ti.<br>
+          Y quiero que sepas que lo que siento es real.</span>
+        </p>
+        <div class="carta-verso">"Toda tú eres hermosa, amada mía, y en ti no hay defecto." — Cantares 4:7</div>
+        <span class="carta-firma">—De Luis para ti 💛</span>
+      </div>
+    </div>
+
+    <div class="decisions-recap" id="decisionsRecap">
+      <div class="decisions-title">✦ tus decisiones esta noche ✦</div>
+      <div id="decisionsList"></div>
+    </div>
+
+    <div class="heart-beat">🌹</div><br>
+
+    <button class="btn-wa" onclick="sendWhatsApp()">
+      <span class="btn-wa-icon">💬</span>
+      Enviar mis decisiones a Luis
+    </button>
+    <button class="btn-replay" onclick="replay()">↺ Volver a jugar</button>
+  </div>
+
+</div>
+
+<!--<div id="mpill">
+  <button class="mp-btn" id="mpBtn" onclick="toggleM()">▶</button>
+  <div class="mp-info">nuestra canción</div>
+  <div class="mp-bars">
+    <div class="mp-bar"></div><div class="mp-bar"></div>
+    <div class="mp-bar"></div><div class="mp-bar"></div>
+  </div>-->
+</div>
+</body>
+</html>
